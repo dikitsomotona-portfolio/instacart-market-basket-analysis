@@ -1,12 +1,12 @@
 # Instacart Market Basket Analysis
 
-## Project Overview
+## 📌 Project Overview
 
 This project applies Python-based data analytics techniques to the Instacart grocery shopping dataset.
 
 The analysis explores customer purchasing behaviour, product trends and relationships between products using exploratory data analysis and statistical inference.
 
-## Tools & Technologies
+## 🛠️ Tools & Technologies
 
 * Python
 * Pandas
@@ -15,7 +15,7 @@ The analysis explores customer purchasing behaviour, product trends and relation
 * Google Colab
 * Google Drive
 
-## Project Work
+## 🔍 Project Work
 
 The project is divided into several analytical stages:
 
@@ -26,7 +26,7 @@ The project is divided into several analytical stages:
 * Chi-Square Goodness-of-Fit testing
 * Chi-Square Test of Independence
 
-## Analysis Areas
+## 📈 Analysis Areas
 
 The analysis focuses on understanding:
 
@@ -37,7 +37,8 @@ The analysis focuses on understanding:
 * Statistical significance of observed patterns
 * Evidence-based conclusions from the dataset
 
-## Notebooks
+## 📓 Notebooks
+
 
 The repository contains the notebooks used throughout the analysis:
 
@@ -49,7 +50,7 @@ The repository contains the notebooks used throughout the analysis:
 6. `T07_ChiSquare_GOF.ipynb`
 7. `T10_ChiSquare_Independence.ipynb`
 
-## Outputs
+## 📊 Outputs
 
 The `outputs/figures` folder contains the graphs and visualisations generated during the analysis, including:
 
@@ -60,7 +61,8 @@ The `outputs/figures` folder contains the graphs and visualisations generated du
 * Boxplots
 * Statistical analysis visualisations
 
-## Key Skills Demonstrated
+
+## 🎯 Key Skills Demonstrated
 
 * Python programming for data analysis
 * Data cleaning and preparation
@@ -72,7 +74,7 @@ The `outputs/figures` folder contains the graphs and visualisations generated du
 * Interpreting analytical results
 * Working with retail data
 
-## Project Outcome
+## 🏆 Project Outcome
 
 The project demonstrates the use of Python and statistical analysis techniques to explore a large retail dataset and derive insights from customer purchasing behaviour.
 
