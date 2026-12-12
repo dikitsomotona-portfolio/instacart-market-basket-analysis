@@ -76,8 +76,16 @@ The `outputs/figures` folder contains the graphs and visualisations generated du
 
 The project demonstrates the use of Python and statistical analysis techniques to explore a large retail dataset and derive insights from customer purchasing behaviour.
 
-## Dataset
+## 📊 Dataset
 
-The project uses the Instacart grocery shopping dataset provided for the analysis.
+The dataset used in this project is the Instacart Market Basket Analysis dataset.
 
-The original dataset files and intermediate/processed data files are not included in this repository. The notebooks contain the Python code used to load, clean, transform and analyse the data, while the `outputs/figures` folder contains the generated visualisations and analysis results.
+**Download Dataset:** [Download Instacart Dataset](https://drive.google.com/file/d/1RNatj82Balek3I16Zh_GGVvSFCo1rZdq/view?usp=sharing)
+
+The dataset contains six files:
+- orders
+- order_products_prior
+- order_products_train
+- aisles
+- departments
+- products
